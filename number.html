@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+
+        function getUserData() {
+
+            console.log("adddddd");
+            
+            num1 = Number( document.getElementById("num1").value);
+
+            console.log("Number 1 : " + num1);
+
+            
+            num2 = Number(document.getElementById("num2").value);
+
+            console.log("Number 2 : " + num2);
+
+            let result =(num1 + num2);
+            
+
+
+            console.log("Result : " + result);
+
+            document.getElementById("result").value= result;
+
+            
+
+        }
+
+
+
+    </script>
+</head>
+
+<body>
+    <!-- <form> -->
+
+        <table>
+
+
+            <tr>
+                <td> <label for="num1">Number 1: </label></td>
+                <td> <input type="number" class="" id="num1" value=""></td>
+
+
+
+            </tr>
+
+            <tr>
+                <td> <label for="num2">Number 2: </label></td>
+                <td> <input type="number" class="" id="num2" value=""></td>
+
+
+
+            </tr>
+
+            <tr>
+                <td> <label for="result">Result: </label></td>
+                <td> <input type="text" class="" id="result" value=""></td>
+
+
+
+            </tr>
+
+            <tr>
+                <td> <button onclick=" getUserData() "> Add Number</button></td>
+
+
+
+            </tr>
+        </table>
+    <!-- </form> -->
+</body>
+
+</html>
